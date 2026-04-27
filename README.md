@@ -16,9 +16,6 @@ A full-featured **ASP.NET Core MVC** web application for managing clients and th
 - [Configuration](#configuration)
 - [Usage](#usage)
 - [Role & Authorization](#role--authorization)
-- [Screenshots](#screenshots)
-- [Contributing](#contributing)
-
 ---
 
 ## Overview
